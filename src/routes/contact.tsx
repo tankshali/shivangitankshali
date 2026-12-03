@@ -8,7 +8,7 @@ export const Route = createFileRoute("/contact")({
   head: () => ({
     meta: [
       { title: "Contact — Shivangi Tankshali, CPA" },
-      { name: "description", content: "Book a consultation with Shivangi Tankshali, licensed US CPA. Email cashivangitankshali@gmail.com or call +91 99251 93737." },
+      { name: "description", content: "Book a consultation with Shivangi Tankshali, licensed US CPA. Email cashivangitankshali@gmail.com or call +91 70412 66461." },
       { property: "og:title", content: "Contact Shivangi Tankshali, CPA" },
       { property: "og:description", content: "Book a quick consultation about your US tax situation." },
       { property: "og:url", content: "/contact" },
@@ -59,11 +59,11 @@ function Contact() {
                 <p className="mt-1 font-medium text-foreground">cashivangitankshali@gmail.com</p>
               </div>
             </a>
-            <a href="tel:+919925193737" className="flex items-start gap-4 rounded-xl border border-border bg-card p-5 shadow-soft transition-all hover:-translate-y-0.5 hover:shadow-elegant">
+            <a href="tel:+917041266461" className="flex items-start gap-4 rounded-xl border border-border bg-card p-5 shadow-soft transition-all hover:-translate-y-0.5 hover:shadow-elegant">
               <div className="flex h-11 w-11 items-center justify-center rounded-lg bg-primary/5 text-primary"><Phone size={20} /></div>
               <div>
                 <p className="text-xs uppercase tracking-[0.16em] text-muted-foreground">Phone</p>
-                <p className="mt-1 font-medium text-foreground">+91 99251 93737</p>
+                <p className="mt-1 font-medium text-foreground">+91 70412 66461</p>
               </div>
             </a>
             <div className="rounded-xl border border-border bg-secondary/40 p-5">
